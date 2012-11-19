@@ -19,6 +19,8 @@ However, more transforms from the community are welcome!
 
 - Transforms that leverage ta-lib, http://www.ta-lib.org/
    - see also: https://github.com/mrjbq7/ta-lib
+
+
 ## Misc
 
 - Example Algorithms
