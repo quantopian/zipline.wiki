@@ -1,5 +1,5 @@
 We are welcoming contributions from the community.
-Here is a list of topics that could use help.
+Here is a list of topics, ideas, and projects where we could use your help!
 
 ## Data Sources
 
@@ -20,6 +20,38 @@ However, more transforms from the community are welcome!
 - Transforms that leverage ta-lib, http://www.ta-lib.org/
    - see also: https://github.com/mrjbq7/ta-lib
 
+## Risk Analysis
+
+All of our risk analysis happens in this module: https://github.com/quantopian/zipline/blob/master/zipline/finance/risk.py
+
+We would love to see more measures added to the risk output. For example:
+
+- Add Sortino Ratio
+- Add Information Ratio
+
+
+## Modeling
+
+During simulation we need to model certain market behaviors. Currently, we model:
+
+- _slippage_, by which we mean the difference between the price when you ordered and the actual price used to fill of your order.
+- _commissions_, by which we mean the cost per share or per trade for execution. This is broker specific, and so models are parameterized.
+
+We would love to have contributions for:
+
+- Adding new slippage models or refining our existing slippage models. See: https://github.com/quantopian/zipline/blob/master/zipline/finance/slippage.py 
+   - Zipline today supports only market orders. You could add limit, stop, and stop-limit. 
+- Adding new commission models. See: https://github.com/quantopian/zipline/blob/master/zipline/finance/commission.py
+- Adding margin account costs for borrowing cash and securities (in shorting).
+
+
+## Order Management
+
+Algorithms need to choose when to buy/sell and in what quantity. In addition, the algorithm needs to manage working into and out of positions. These problems are fairly distinct from generating signals to buy or sell, and are typically called "Order Management". Currently, zipline provides no specific utilities for order management, so we would love to have contributions that establish common methods. Here are a few examples:
+
+- place orders in cash amounts, rather than share counts. a utility method would convert using the current price.
+- place orders with the stipulation that they be filled at the Volume Weighted Moving Average Price (VWAP).
+- place orders with a target position size, and a time horizon to be filled.
 
 ## Misc
 
@@ -29,5 +61,3 @@ However, more transforms from the community are welcome!
 
 
  
-
-- 
