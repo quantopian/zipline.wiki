@@ -19,6 +19,7 @@ However, more transforms from the community are welcome!
 
 - Transforms that leverage ta-lib, http://www.ta-lib.org/
    - see also: https://github.com/mrjbq7/ta-lib
+- standard deviation of the log returns
 
 ## Risk Analysis
 
@@ -26,8 +27,8 @@ All of our risk analysis happens in this module: https://github.com/quantopian/z
 
 We would love to see more measures added to the risk output. For example:
 
-- Add Sortino Ratio
-- Add Information Ratio
+- Add Sortino Ratio -- done by @rday!
+- Add Information Ratio -- done by @rday!
 
 
 ## Modeling
