@@ -5,6 +5,7 @@ Here is a list of topics, ideas, and projects where we could use your help!
 
 Since there are many possible inputs into what affects the market, the library needs a better 'plugin' ecosystem for data sources. Check out our page on [how to write a datasource](https://github.com/quantopian/zipline/wiki/How-To-code-a-data-source).
 
+- TrueFX data feed, as done by this R package: http://cran.r-project.org/web/packages/TFX/index.html
 - Generic CSVs
 - A Monte Carlo data source, to allow development of models that are immune to historical bias.
 - HTTP and JSON, for the consumption of APIs
