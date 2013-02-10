@@ -22,6 +22,7 @@ However, more transforms from the community are welcome!
 - Transforms that leverage ta-lib, http://www.ta-lib.org/
    - see also: https://github.com/mrjbq7/ta-lib
 - standard deviation of the log returns
+- modify rolling transforms (mavg, stddev, etc) to allow window to be specified in the number of bars, in addition to the number of trading days. Maybe something like mavg(3, units="bars|trading_days")
 
 ## Risk Analysis
 
