@@ -59,6 +59,7 @@ We would love to have contributions for:
 Algorithms need to choose when to buy/sell and in what quantity. In addition, the algorithm needs to manage working into and out of positions. These problems are fairly distinct from generating signals to buy or sell, and are typically called "Order Management". Currently, zipline provides no specific utilities for order management, so we would love to have contributions that establish common methods. Here are a few examples:
 
 - place orders in cash amounts, rather than share counts. a utility method would convert using the current price.
+- place orders as a percent of available capital. For example: 1.0 (fully invested), 0.25 (quarter of available capital), etc.
 - place orders with the stipulation that they be filled at the Volume Weighted Moving Average Price (VWAP).
 - place orders with a target position size, and a time horizon to be filled.
 
