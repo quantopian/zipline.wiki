@@ -18,6 +18,9 @@ Since there are many possible inputs into what affects the market, the library n
    - https://github.com/viorels/mtgox-trader
    - https://github.com/elchupa/MtGox-API
 
+# Data Source Cleaning/Filtering
+
+- Winsorisation of data, to filter out extreme and assumed spurious data values. (#127) 
 
 ## Transforms
 
@@ -68,6 +71,7 @@ Algorithms need to choose when to buy/sell and in what quantity. In addition, th
 - Example Algorithms
 - A CLI harness for the library.
 - Visualizations. (matplotlib, or other tools)
+
 
 
  
