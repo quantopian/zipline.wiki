@@ -12,10 +12,6 @@ Since there are many possible inputs into what affects the market, the library n
 - stocktwits, http://stocktwits.com/
 - estimize, http://www.estimize.com/
 - recordedfuture, https://www.recordedfuture.com/
-- Bitcoin data source: mtgox has a very sane js-library to retrieve prices. Several python wrappers exist:
-   - https://github.com/goncalopp/python-mtgox
-   - https://github.com/viorels/mtgox-trader
-   - https://github.com/elchupa/MtGox-API
 
 # Data Source Cleaning/Filtering
 
