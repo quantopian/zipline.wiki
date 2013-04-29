@@ -6,7 +6,6 @@ Here is a list of topics, ideas, and projects where we could use your help!
 Since there are many possible inputs into what affects the market, the library needs a better 'plugin' ecosystem for data sources. Check out our page on [how to write a datasource](https://github.com/quantopian/zipline/wiki/How-To-code-a-data-source).
 
 - TrueFX data feed, as done by this R package: http://cran.r-project.org/web/packages/TFX/index.html
-- Generic CSVs
 - A Monte Carlo data source, to allow development of models that are immune to historical bias.
 - HTTP and JSON, for the consumption of APIs
 - stocktwits, http://stocktwits.com/
@@ -47,7 +46,6 @@ During simulation we need to model certain market behaviors. Currently, we model
 We would love to have contributions for:
 
 - Adding new slippage models or refining our existing slippage models. See: https://github.com/quantopian/zipline/blob/master/zipline/finance/slippage.py 
-   - Zipline today supports only market orders. You could add limit, stop, and stop-limit. 
 - Adding new commission models. See: https://github.com/quantopian/zipline/blob/master/zipline/finance/commission.py
 - Adding margin account costs for borrowing cash and securities (in shorting).
 
