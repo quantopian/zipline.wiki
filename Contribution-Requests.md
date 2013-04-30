@@ -11,6 +11,7 @@ Since there are many possible inputs into what affects the market, the library n
 - stocktwits, http://stocktwits.com/
 - estimize, http://www.estimize.com/
 - recordedfuture, https://www.recordedfuture.com/
+- Useful data sources like FRED that the R package quantmod provides that would be useful to have. Either use quantmod to pull down all non-equity data that you're missing and load into a db, or possibly port the code? http://www.quantmod.com/documentation/00Index.html#G
 - Bitcoin data source: mtgox has a very sane js-library to retrieve prices. Several python wrappers exist:
    - https://github.com/goncalopp/python-mtgox
    - https://github.com/viorels/mtgox-trader
