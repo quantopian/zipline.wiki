@@ -26,8 +26,7 @@ Since there are many possible inputs into what affects the market, the library n
 Zipline already has some transforms builtin, e.g. the MovingStandardDev transform.
 However, more transforms from the community are welcome! 
 
-- Transforms that leverage ta-lib, http://www.ta-lib.org/
-   - see also: https://github.com/mrjbq7/ta-lib
+- Transforms that leverage ta-lib, http://www.ta-lib.org/ -- done by @jlowin!
 - standard deviation of the log returns
 - modify rolling transforms (mavg, stddev, etc) to allow window to be specified in the number of bars, in addition to the number of trading days. Maybe something like mavg(3, units="bars|trading_days")
 
