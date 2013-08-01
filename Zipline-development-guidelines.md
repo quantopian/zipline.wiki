@@ -1,6 +1,6 @@
 ### Commit messages
 Standard acronyms to start the commit message with are:
-
+```
 BLD: change related to building zipline
 BUG: bug fix
 DEP: deprecate something, or remove a deprecated object
@@ -13,7 +13,7 @@ STY: style fix (whitespace, PEP8)
 TST: addition or modification of tests
 REL: related to releasing numpy
 PERF: Performance enhancements
-
+```
 ### Pulling in Pull Requests (PRs)
 
 Example for correctly pulling in PR 135.
