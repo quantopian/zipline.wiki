@@ -14,6 +14,31 @@ TST: addition or modification of tests
 REL: related to releasing Zipline
 PERF: Performance enhancements
 ```
+
+Some commit style guidelines:
+
+Commit lines should be no longer than 72 characters.
+First line of the commit should include a the aforementioned prefix.
+There should be an empty line between the commit subject and the body of the commit.
+In general, the message should be in the imperative tense.
+Best practice is to include not only what change, by *why*.
+
+e.g.
+
+```
+MAINT: Remove unused calculations of max_leverage, et al.
+
+    In the performance period the max_leverage, max_capital_used,
+    cumulative_capital_used were calculated but not used.
+
+    At least one of those calculations, max_leverage, was causing a
+    divide by zero error.
+    Instead of papering over that error, the entire calculation was
+    a bit suspect so removing, with possibility of adding it back in
+    later with handling the case (or raising appropriate errors) when
+    the algorithm has little cash on hand.
+```
+
 ### Pulling in Pull Requests (PRs)
 
 Example for correctly pulling in PR 135.
