@@ -32,7 +32,7 @@ However, more transforms from the community are welcome!
 
 ## Risk Analysis
 
-All of our risk analysis happens in this module: https://github.com/quantopian/zipline/blob/master/zipline/finance/risk.py
+All of our risk analysis happens in this module: https://github.com/quantopian/zipline/blob/master/zipline/finance/risk/risk.py
 
 We would love to see more measures added to the risk output. For example:
 
