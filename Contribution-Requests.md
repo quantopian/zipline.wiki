@@ -63,6 +63,11 @@ Algorithms need to choose when to buy/sell and in what quantity. In addition, th
 - place orders with the stipulation that they be filled at the Volume Weighted Moving Average Price (VWAP).
 - place orders with a target position size, and a time horizon to be filled.
 
+## Dividends
+
+- Track a "receivable" counter so that an algo can know that the cash is expected, at least for the purposes of smoothing the returns.
+- Pass dividends as events into handle_data() so that they can be used as an input into the algorithm behavior.
+
 ## Misc
 
 - Example Algorithms
