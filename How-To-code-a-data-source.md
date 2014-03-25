@@ -1,5 +1,5 @@
 # Steps to create a new data source class
-1. Implement a new class that extends DataSource
+1. Implement a new class that extends DataSource (from zipline.sources.data_source import DataSource)
 2. You must provide an init method that:
     * takes arguments for any connection info
     * takes date range parameters
