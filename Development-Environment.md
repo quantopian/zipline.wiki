@@ -1,8 +1,8 @@
 Development Environment
 -----------------------
 
-The following guide assumes your system has [virtualenvwrapper]https://bitbucket.org/dhellmann/virtualenvwrapper
-and [pip]http://www.pip-installer.org/en/latest/ already installed.
+The following guide assumes your system has [virtualenvwrapper](https://bitbucket.org/dhellmann/virtualenvwrapper)
+and [pip](http://www.pip-installer.org/en/latest/ already installed.)
 
 You'll need to install some C library dependencies:
 
