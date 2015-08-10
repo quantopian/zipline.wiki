@@ -28,7 +28,7 @@ pip install -r ./etc/requirements_dev.txt
 Finally, install zipline in develop mode (from the zipline source root dir):
 
 ```
-python setup.py  build_ext --inplace develop
+python setup.py  build_ext --inplace
 ```
 
 Style Guide
